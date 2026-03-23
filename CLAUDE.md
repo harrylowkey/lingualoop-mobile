@@ -1,4 +1,4 @@
-# LinguaLoop Mobile — CLAUDE.md
+﻿# LinguaLoop Mobile — CLAUDE.md
 
 > **Read this file first on every session.**
 > This is the React Native + Expo repo (`lingualoop-mobile`).
